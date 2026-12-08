@@ -1,0 +1,100 @@
+{
+  "record_id": "ARR-2026-3W6P35E7QP93TV2F",
+  "cert_01": {
+    "status": "PASS",
+    "counts": {
+      "K3": 192,
+      "SQ": 144,
+      "RH60": 192,
+      "Z4": 48
+    },
+    "distinct_2planes_through_origin": {
+      "K3": 16,
+      "RH60": 16,
+      "SQ": 18,
+      "K3_equals_RH60_planes": true
+    },
+    "gram_norms_all_6_planes": {
+      "K3": 24,
+      "SQ": 96,
+      "RH60": 96,
+      "Z4": 8
+    }
+  },
+  "cert_02": {
+    "status": "PASS",
+    "planes_verified": 6,
+    "K3_Oa2": "-5/36 * ||k||^2",
+    "SQ_Oa2": "-8/36 * ||k||^2",
+    "RH60_Oa2": "-11/36 * ||k||^2",
+    "arithmetic_progression": [
+      5,
+      8,
+      11
+    ]
+  },
+  "cert_03": {
+    "status": "PASS",
+    "RH60_over_K3_quartic_ratio": "37/7",
+    "ambient_deg5_monomials_per_plane": 224,
+    "nonzero_monomials_per_plane": {
+      "K3": 22,
+      "SQ": 24,
+      "RH60": 22
+    },
+    "explicit_gauge_invariant_R5_K3_and_SQ_verified": true,
+    "planes_verified_all_4_pol": 6
+  },
+  "cert_04": {
+    "status": "PASS",
+    "unique_weights": {
+      "w_K3": "32/15",
+      "w_SQ": "-3/5",
+      "w_RH60": "-8/15"
+    },
+    "O_a2_residual": "0",
+    "O_a4_residual_all_6_planes": "-(1/60) * ||k||^4 * F_{mu nu}",
+    "off_plane_leakage_through_Oa4": 0
+  },
+  "cert_05": {
+    "status": "PASS",
+    "Z4_Oa2_all_6_planes": "-(k_mu^2 + k_nu^2)/6",
+    "Z4_elementary_nogo_verified": true
+  },
+  "cert_06": {
+    "status": "PASS",
+    "chiral_gram_norms": {
+      "K3": 48,
+      "SQ": 192,
+      "RH60": 192
+    },
+    "sd_asd_exact_orthogonality_and_parity_swap": true
+  },
+  "cert_07": {
+    "status": "PASS",
+    "q_D4_star_Oa2": "0",
+    "q_D4_star_Oa4": "-(||k||^4 + ||p||^4)/60 (100% SO(4)-isotropic)",
+    "q_Z4_Oa2": "-(k_0^2 + k_1^2 + p_2^2 + p_3^2)/6 (anisotropic)"
+  },
+  "cert_08": {
+    "status": "PASS",
+    "Oh_order": 48,
+    "EB_irrep": "A1- (0-+ pseudoscalar, multiplicity 1)",
+    "schur_mixing_with_A1p_Ep_T2p": [
+      0,
+      0,
+      0
+    ]
+  },
+  "cert_09": {
+    "status": "PASS",
+    "total_origin_anchored_closed_loops": 528,
+    "exact_SUN_gauge_covariance_verified": true
+  },
+  "cert_10": {
+    "status": "PASS",
+    "float_literals": 0,
+    "float_calls": 0,
+    "float_imports": 0
+  }
+}

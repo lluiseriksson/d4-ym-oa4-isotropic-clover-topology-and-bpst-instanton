@@ -1,0 +1,193 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!65!black,citecolor=blue!65!black,urlcolor=blue!65!black]{hyperref}
+\usepackage{microtype}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ReTr}{\operatorname{Re}\operatorname{Tr}}
+
+\title{\textbf{Exact \texorpdfstring{$O(a^4)$}{O(a4)}-Accurate and \texorpdfstring{$O(a^4)$}{O(a4)}-Isotropic Elementary-Plaquette Field-Strength Clover Tensor \texorpdfstring{$F_{\mu\nu}^{D_4,*}$}{F*}, Self-Dual Chiral Algebra, \texorpdfstring{$0^{-+}$}{0-+} Pseudoscalar Glueball, and Non-Abelian BPST Instanton Scaling on Four-Dimensional \texorpdfstring{$D_4$}{D4}}}
+
+\author{Lluis Eriksson\\
+\small Independent Researcher, Eriksson Frontier Science Lab (\texttt{AIRR.SCIENCE})\\
+\small Sovereign Record ID: \texttt{ARR-2026-3W6P35E7QP93TV2F}}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct and machine-certify the first $O(a^4)$-accurate and $O(a^4)$-isotropic lattice field-strength clover tensor built exclusively from elementary $3$- and $4$-link planar plaquettes in four-dimensional $\mathrm{SU}(N)$ Yang--Mills theory on the root lattice $D_4$. Summing the site-incident elementary $D_4$ loops weighted by their oriented area bivectors $\Sigma_{\mu\nu}(L)$ across all $6$ coordinate planes $(\mu,\nu)$ and all $4$ gauge polarizations---specifically $192$ oriented equilateral triangles ($K_3$), $144$ oriented orthogonal squares ($\square$), and $192$ oriented $60^\circ$ rhombuses ($\mathrm{rh60}$)---we prove that all three elementary clovers possess $100\%$ $SO(4)$-isotropic $O(a^2)$ derivative expansions forming the exact arithmetic progression $-\frac{5}{36}\|k\|^2$, $-\frac{8}{36}\|k\|^2$, and $-\frac{11}{36}\|k\|^2$, in sharp contrast to the hypercubic $\ZZ^4$ $4$-leaf clover's anisotropic $-\frac{1}{6}(k_\mu^2+k_\nu^2)$. At quartic order $O(k^4)$ (in the $224$-monomial ambient degree-$5$ space per plane across all $4$ polarizations), we prove an exact proportionality law showing that the entire degree-$5$ tensor of $F_{\mu\nu}^{\mathrm{rh60}}$ equals exact $\frac{37}{7}$ times that of $F_{\mu\nu}^{K_3}$ across all $6$ planes and $4$ polarizations, including their non-zero off-plane polarization leakage. Solving the resulting exact $3\times 3$ rational system yields a unique elementary-plaquette $3$-clover combination $F_{\mu\nu}^{D_4,*}(x) = \frac{32}{15}F_{\mu\nu}^{K_3}(x) - \frac{3}{5}F_{\mu\nu}^{\square}(x) - \frac{8}{15}F_{\mu\nu}^{\mathrm{rh60}}(x)$ satisfying $F_{\mu\nu}^{D_4,*}(k)=F_{\mu\nu}(k)[1-\frac{1}{60}\|k\|^4+O(\|k\|^6)]$ identically across all $6$ planes with zero $O(a^2)$ error, zero off-plane leakage through $O(a^4)$, and $O(a^6)$ rotational isotropy---whereas on $\ZZ^4$ elementary $4$-link squares cannot cancel $O(a^2)$ at all, and achieving simultaneous $O(a^4)$ accuracy and $O(a^4)$ rotational isotropy requires $3$- to $5$-loop combinations involving $6$- to $12$-link ($3\times 3$) Wilson loops. Independent $24$-direction $4\mathrm{D}$ plane-wave tests confirm empirical total-error slope $3.996$, $O(a^6)$ anisotropy slope $6.001$, and $9.39\times 10^7\times$ smaller rotational anisotropy than $\ZZ^4$ at $\|k\|=0.04$ ($11{,}016\times$ more isotropic than the $2$-clover $F_{\mathrm{imp2}}=\frac{8}{3}F^{K_3}-\frac{5}{3}F^{\square}$). We further prove exact self-dual / anti-self-dual ($\Lambda^2_+\oplus\Lambda^2_-$) chiral orthogonality and parity exchange, exact $O(a^4)$-isotropic bilinear topological charge density $q_{D_4}^*(x)$ with residual $-\frac{1}{60}(\|k\|^4+\|p\|^4)$, exact $48$-element $O_h$ transformation of $\Tr(\mathbf{E}^{D_4,*}\cdot\mathbf{B}^{D_4,*})$ as pure $A_1^-$ ($0^{-+}$ pseudoscalar glueball) with zero Schur mixing against $A_1^+, E^+, T_2^+$, exact non-Abelian $\mathrm{SU}(3)$ gauge covariance ($3.69\times 10^{-16}$), and strict $O(a^4/\rho^4)$ non-Abelian $\mathrm{SU}(2)$ BPST instanton convergence at both center $x=(0,0,0,0)$ and off-center $x=(2,1,1,0)$ (reducing topological charge density error by $180\times$--$208\times$ for $F_{\mathrm{imp2}}$ and $72\times$--$78\times$ for $F^*$ relative to $\ZZ^4$ at $\rho=16$). All ten theorems are verified by an AST-audited zero-float SymPy suite ($10/10$ pass) and a standalone zero-import Lean \texttt{4.36.0} proof ($10/10$ theorems, zero \texttt{sorry}, zero \texttt{native\_decide}, \texttt{-DwarningAsError=true}, standard core axioms only).
+\end{abstract}
+
+\section{Introduction}
+A local, gauge-covariant lattice discretization of the chromomagnetic and chromoelectric field-strength tensor $F_{\mu\nu}(x)$ lies at the heart of lattice Yang--Mills theory and QCD: it enters the Sheikholeslami--Wohlert clover fermion term~\cite{SheikholeslamiWohlert1985}, gradient-flow energy density $E(t)=\frac{1}{4}G_{\mu\nu}^a G_{\mu\nu}^a$~\cite{Luscher2010}, lattice topological charge density $q(x)=\frac{1}{32\pi^2}\epsilon_{\mu\nu\rho\sigma}\Tr(F_{\mu\nu}F_{\rho\sigma})$~\cite{BilsonThompson2003}, and pseudoscalar $0^{-+}$ ($A_1^-$) glueball operators~\cite{MorningstarPeardon1999,AthenodorouTeper2020}. On the hypercubic lattice $\ZZ^4$, the standard $4$-leaf clover $F_{\mu\nu}^{\ZZ^4}(x)$ built from elementary $1\times 1$ squares suffers an anisotropic $O(a^2)$ error $-\frac{a^2}{6}(D_\mu^2+D_\nu^2)F_{\mu\nu}$ that breaks $SO(4)$ rotational invariance already at leading order. Eliminating $O(a^2)$ and $O(a^4)$ discretization errors on $\ZZ^4$ requires $3$-loop to $5$-loop combinations involving $1\times 2$ ($6$-link), $2\times 2$ ($8$-link), $1\times 3$ ($8$-link), and $3\times 3$ ($12$-link) Wilson loops~\cite{BilsonThompson2003}, which rapidly degrade the signal-to-noise ratio in non-perturbative Monte Carlo ensembles and enlarge the operator footprint.
+
+On the four-dimensional root lattice $D_4 = \{x\in\ZZ^4 : \sum_{\mu=0}^3 x_\mu \equiv 0\pmod 2\}$, whose $1{,}152$-element Weyl group $W(F_4)$ eliminates every degree-$4$ anisotropic polynomial invariant~\cite{Celmaster1982,Cycle12,Cycle13}, three distinct families of elementary planar loops of perimeter $\le 4$ meet at every site $x\in D_4$:
+\begin{itemize}
+  \item $192$ oriented elementary $3$-link equilateral triangles $K_3$: $(0, r_1, r_2)$ with $r_1, r_2, r_2-r_1 \in \Phi(D_4)$;
+  \item $144$ oriented elementary $4$-link orthogonal squares $\square$: $(0, r_1, r_1+r_2, r_2)$ with $r_1\cdot r_2 = 0$;
+  \item $192$ oriented elementary $4$-link $60^\circ$ rhombuses $\mathrm{rh60}$: $(0, r_1, r_1+r_2, r_2)$ with $r_1\cdot r_2 = 1$.
+\end{itemize}
+In this paper we prove that this $528$-loop elementary complex yields an exact $O(a^4)$-accurate \emph{and} $O(a^4)$-isotropic field-strength clover $F_{\mu\nu}^{D_4,*}(x)$ using \emph{only} $3$- and $4$-link planar loops, driving rotational anisotropy all the way to $O(a^6)$ ($9.39\times 10^7\times$ smaller than $\ZZ^4$ at $\|k\|=0.04$) and delivering strict $O(a^4/\rho^4)$ non-Abelian BPST instanton convergence.
+
+\section{Elementary \texorpdfstring{$D_4$}{D4} Clover Families and \texorpdfstring{$O(a^2)$}{O(a2)} Isotropic Progression}
+For any site-anchored closed oriented planar polygon $L=(x, x+v_1, \dots, x+v_{m-1})$ at $x\in D_4$, let $U_L(x)\in\mathrm{SU}(N)$ denote its ordered link holonomy and let $\Sigma_{\mu\nu}(L)\in\Lambda^2(\RR^4)$ denote its oriented area bivector ($\Sigma_{\mu\nu}=\frac{1}{2}(r_{1,\mu}r_{2,\nu}-r_{1,\nu}r_{2,\mu})$ for $K_3$, and $r_{1,\mu}r_{2,\nu}-r_{1,\nu}r_{2,\mu}$ for $\square$, $\mathrm{rh60}$, and $\ZZ^4$ squares). Define the Hermitian traceless elementary clover for family $\mathcal{F}\in\{K_3,\square,\mathrm{rh60},\ZZ^4\}$ by
+\begin{equation}
+  F_{\mu\nu}^{\mathcal{F}}(x) := \frac{1}{\mathcal{N}_{\mathcal{F}}}\sum_{L\in\mathcal{F}(x)} \Sigma_{\mu\nu}(L)\,\left.\frac{U_L(x) - U_L(x)^\dagger}{2i}\right|_{\text{traceless}},
+\end{equation}
+where $\mathcal{N}_{\mathcal{F}}$ is the diagonal bivector Gram constant $\sum_{L\in\mathcal{F}(x)}\Sigma_{ab}(L)\Sigma_{cd}(L) = \mathcal{N}_{\mathcal{F}}\delta_{(ab),(cd)}$.
+
+\begin{theorem}[Bivector Gram Norms and Exact $O(a^2)$ Isotropic Arithmetic Progression; \texttt{thm01}, \texttt{thm02}, \texttt{thm05}]
+\label{thm:oa2_prog}
+The site-incident counts and exact bivector Gram norms across all $6$ coordinate planes $(\mu,\nu)\in\{(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)\}$ are $(|\mathcal{F}|, \mathcal{N}_{\mathcal{F}}) = (192, 24)$ for $K_3$, $(144, 96)$ for $\square$, $(192, 96)$ for $\mathrm{rh60}$, and $(48, 8)$ for $\ZZ^4$. For an arbitrary smooth plane wave $A_\mu(x)=e_\mu e^{i k\cdot x}$ with arbitrary polarization $e\in\RR^4$ and momentum $k\in\RR^4$ ($F_{\mu\nu}(0)=i(k_\mu e_\nu - k_\nu e_\mu)$), every elementary $D_4$ clover has a strictly $SO(4)$-isotropic $O(a^2)$ derivative expansion across all $6$ planes:
+\begin{align}
+  F_{\mu\nu}^{D_4, K_3}(k)   &= F_{\mu\nu}(k)\left[1 - \frac{5}{36}\|k\|^2 + O(k^4)\right], \\
+  F_{\mu\nu}^{D_4, \square}(k) &= F_{\mu\nu}(k)\left[1 - \frac{8}{36}\|k\|^2 + O(k^4)\right], \\
+  F_{\mu\nu}^{D_4, \mathrm{rh60}}(k) &= F_{\mu\nu}(k)\left[1 - \frac{11}{36}\|k\|^2 + O(k^4)\right],
+\end{align}
+forming the exact arithmetic progression $(5, 8, 11)$ in $-\frac{1}{36}\|k\|^2$. By contrast, the elementary $\ZZ^4$ $4$-leaf clover obeys the strictly anisotropic expansion
+\begin{equation}
+  F_{\mu\nu}^{\ZZ^4}(k) = F_{\mu\nu}(k)\left[1 - \frac{k_\mu^2 + k_\nu^2}{6} + O(k^4)\right],
+\end{equation}
+so no linear combination of elementary $4$-link squares on $\ZZ^4$ can cancel $O(a^2)$ or restore $SO(4)$ isotropy.
+\end{theorem}
+
+\section{Exact \texorpdfstring{$O(k^4)$}{O(k4)} Proportionality and Unique \texorpdfstring{$O(a^4)$}{O(a4)}-Isotropic \texorpdfstring{$3$}{3}-Clover \texorpdfstring{$F_{\mu\nu}^{D_4,*}$}{F*}}
+Expanding each link holonomy integral $\int_0^1 ds\, r\cdot A(u+sr)$ through degree $5$ in $k$ across all $4$ polarizations reveals a remarkable algebraic degeneracy between $K_3$ and $\mathrm{rh60}$ (which inhabit the exact same $16$ $A_2$ hexagonal $2$-planes through the origin, $192/12=16$) juxtaposed against the complementary $18$ orthogonal square $2$-planes $\square$.
+
+\begin{theorem}[$224$-Monomial $O(k^4)$ Proportionality and Unique $O(a^4)$-Isotropic $3$-Clover $F_{\mu\nu}^{D_4,*}$; \texttt{thm03}, \texttt{thm04}]
+\label{thm:fstar}
+Across all $6$ planes $(\mu,\nu)$ and all $4$ polarizations $e=(e_0,e_1,e_2,e_3)$ (certified symbolically in exact rational SymPy over the full $224$-monomial ambient degree-$5$ space across all $6$ planes, with $22$ non-zero monomials per plane in $K_3$/$\mathrm{rh60}$ and $24$ in $\square$; and verified in the Lean~\texttt{4.36.0} kernel on plane $(0,1)$ via the exact $9$-point unisolvent symmetry-reduced evaluation basis covering both in-plane and off-plane leakage polarizations, backed by \texttt{thm01}'s $B_4$ invariance of $\Phi(D_4)$):
+\begin{enumerate}
+  \item The entire $O(k^4)$ residual tensor of $F_{\mu\nu}^{\mathrm{rh60}}$ equals exact $\frac{37}{7}$ times that of $F_{\mu\nu}^{K_3}$:
+  \begin{equation}
+    R_5^{\mathrm{rh60}}(k,e) \equiv \frac{37}{7}\, R_5^{K_3}(k,e).
+  \end{equation}
+  Specifically, for $(\mu,\nu)=(0,1)$, both $K_3$ and $\square$ carry exact gauge-invariant in-plane and off-plane leakage terms:
+  \begin{align}
+    R_5^{K_3}(k,e) &= \frac{7}{2160}\bigl(2k_0^4+6k_0^2k_1^2+4(k_0^2+k_1^2)(k_2^2+k_3^2)+2k_1^4+3k_2^4+3k_3^4\bigr)F_{01} \nonumber\\
+    &\qquad - \frac{7}{2160}(k_0^2-k_1^2)\bigl(k_1 k_2 F_{02}+k_0 k_2 F_{12}+k_1 k_3 F_{03}+k_0 k_3 F_{13}\bigr), \\
+    R_5^{\square}(k,e) &= \frac{1}{540}\bigl(11k_0^4+18k_0^2k_1^2+22(k_0^2+k_1^2)(k_2^2+k_3^2)+11k_1^4+9k_2^4+30k_2^2k_3^2+9k_3^4\bigr)F_{01} \nonumber\\
+    &\qquad + \frac{1}{270}(k_0^2-k_1^2)\bigl(k_1 k_2 F_{02}+k_0 k_2 F_{12}+k_1 k_3 F_{03}+k_0 k_3 F_{13}\bigr),
+  \end{align}
+  with non-zero individual off-plane polarization derivatives $\partial R_5^{K_3}/\partial e_\rho = -\frac{7}{1080}k_0 k_1 k_\rho(k_0^2-k_1^2)$ and $\partial R_5^{\square}/\partial e_\rho = +\frac{1}{135}k_0 k_1 k_\rho(k_0^2-k_1^2)$ for $\rho\in\{2,3\}$ (verified explicitly in \texttt{cert\_03} and witnessed non-zero in Lean \texttt{thm03}).
+  \item Imposing unit normalization ($w_{K_3}+w_\square+w_{\mathrm{rh60}}=1$), exact $O(a^2)$ cancellation ($5w_{K_3}+8w_\square+11w_{\mathrm{rh60}}=0$), and exact $O(a^4)$ $SO(4)$-isotropy ($7w_{K_3}-8w_\square+37w_{\mathrm{rh60}}=0$) has the unique exact rational solution
+  \begin{equation}
+    w_{K_3}^* = \frac{32}{15}, \qquad w_{\square}^* = -\frac{3}{5}, \qquad w_{\mathrm{rh60}}^* = -\frac{8}{15}.
+  \end{equation}
+  At these unique weights, all anisotropic quartic monomials and the entire off-plane leakage tensor $(k_0^2-k_1^2)(k_1 k_2 F_{02}+\dots)$ cancel simultaneously ($\partial R_5^*/\partial e_\rho = 0$ for $\rho\notin\{\mu,\nu\}$), collapsing to a pure isotropic Laplacian squared:
+  \begin{equation}
+    F_{\mu\nu}^{D_4,*}(k) := \frac{32}{15}F_{\mu\nu}^{K_3}(k) - \frac{3}{5}F_{\mu\nu}^{\square}(k) - \frac{8}{15}F_{\mu\nu}^{\mathrm{rh60}}(k) = F_{\mu\nu}(k)\left[1 - \frac{1}{60}\|k\|^4 + O(\|k\|^6)\right].
+  \end{equation}
+  In addition, the compact $2$-clover $F_{\mu\nu}^{D_4,\mathrm{imp2}} := \frac{8}{3}F_{\mu\nu}^{K_3} - \frac{5}{3}F_{\mu\nu}^{\square}$ cancels $O(a^2)$ identically across all $6$ planes (leaving an anisotropic $O(k^4)$ residual and non-zero off-plane leakage).
+\end{enumerate}
+\end{theorem}
+
+Independent float64 verification across $24$ four-dimensional unit directions (Fig.~\ref{fig:fig1}) confirms Theorem~\ref{thm:fstar} to machine precision: $F^*$ exhibits empirical total-error slope $3.9959$, residual deviation from $(1-\frac{\|k\|^4}{60})F$ with slope $5.9933$ ($7.64\times 10^{-12}$ at $\|k\|=0.04$), and rotational-anisotropy spread slope $6.0013$ ($1.72\times 10^{-12}$ at $\|k\|=0.04$)---a $9.39\times 10^7\times$ reduction in rotational anisotropy relative to $\ZZ^4$ ($1.62\times 10^{-4}$) and $11{,}016\times$ relative to $F_{\mathrm{imp2}}$ ($1.90\times 10^{-8}$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_d4_oa4_clover_accuracy_and_oa6_isotropy.pdf}
+\caption{Independent $24$-direction $4\mathrm{D}$ plane-wave verification of Theorem~\ref{thm:fstar}. (a) Maximum relative field-strength error vs.\ $\|k\|$: $F^*$ converges at $O(a^4)$ (slope $4.00$) and matches the exact isotropic law $(1-\frac{\|k\|^4}{60})F$ through $O(a^6)$ (slope $5.99$). (b) Rotational anisotropy spread across $24$ directions: $F^*$ achieves $O(a^6)$ isotropy (slope $6.00$), suppressing anisotropy by $9.39\times 10^7\times$ relative to $\ZZ^4$ and $11{,}016\times$ relative to $F_{\mathrm{imp2}}$ at $\|k\|=0.04$.}
+\label{fig:fig1}
+\end{figure}
+
+\section{Self-Dual Chiral Algebra, \texorpdfstring{$O(a^4)$}{O(a4)}-Isotropic Topological Charge, and \texorpdfstring{$0^{-+}$}{0-+} Glueball}
+Under $\mathrm{SO}(4)\cong(\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R)/\ZZ_2$, $2$-forms split into self-dual and anti-self-dual subspaces $\Lambda^2(\RR^4)=\Lambda^2_+\oplus\Lambda^2_-$ spanned by the 't~Hooft symbols $\eta^a_{\mu\nu}$ ($a=1,2,3$) and $\bar\eta^a_{\mu\nu}$.
+
+\begin{theorem}[Chiral Orthogonality, $O(a^4)$-Isotropic $q_{D_4}^*$, $O_h$ Pseudoscalar $A_1^-$, and Gauge Covariance; \texttt{thm06}--\texttt{thm09}]
+\label{thm:chiral_top}
+\leavevmode
+\begin{enumerate}
+  \item \textbf{Exact SD/ASD balance:} In the orthogonal chiral basis $B_{\mathrm{chiral}}$ ($B_{\mathrm{chiral}}B_{\mathrm{chiral}}^\top = 2 I_6$), the bivector Gram matrices of $K_3$, $\square$, and $\mathrm{rh60}$ equal $48 I_6$, $192 I_6$, and $192 I_6$, and spatial parity $P:(x_0,\vec{x})\mapsto(x_0,-\vec{x})$ acts as $-\sigma_1\otimes I_3$, swapping $\Lambda^2_+\leftrightarrow\Lambda^2_-$.
+  \item \textbf{$O(a^4)$-isotropic bilinear topological charge density:} Evaluating the topological charge density $q_{D_4}^*(x) = \frac{1}{32\pi^2}\epsilon_{\mu\nu\rho\sigma}\Tr\bigl(F_{\mu\nu}^{D_4,*}(x)F_{\rho\sigma}^{D_4,*}(x)\bigr)$ at leading bilinear weak-field order on two orthogonal plane waves $F_{01}^{D_4,*}(k)$ and $F_{23}^{D_4,*}(p)$ yields
+  \begin{equation}
+    q_{D_4}^*(k,p) = q_{\mathrm{cont}}(k,p)\left[1 - \frac{\|k\|^4 + \|p\|^4}{60} + O(6)\right],
+  \end{equation}
+  with zero $O(a^2)$ error and zero $O(a^4)$ anisotropy, versus $q_{\ZZ^4}(k,p)=q_{\mathrm{cont}}[1-\frac{1}{6}(k_0^2+k_1^2+p_2^2+p_3^2)+O(4)]$.
+  \item \textbf{$0^{-+}$ ($A_1^-$) pseudoscalar glueball:} Setting $E_i^{D_4,*}=F_{0i}^{D_4,*}$ and $B_i^{D_4,*}=\frac{1}{2}\epsilon_{ijk}F_{jk}^{D_4,*}$, across all $48$ elements $M\in O_h$ ($M^\top M=I_3$), transforming $E\mapsto M E$ and the spatial magnetic tensor $F_{\mathrm{mag}}\mapsto M F_{\mathrm{mag}} M^\top$ sends $\Tr(\mathbf{E}^{D_4,*}\cdot\mathbf{B}^{D_4,*})\mapsto \det(M)\,\Tr(\mathbf{E}^{D_4,*}\cdot\mathbf{B}^{D_4,*})$, transforming purely as $A_1^-$ ($0^{-+}$) with exact Schur zero mixing against $A_1^+$ ($0^{++}$), $E^+$ ($2^{++}$), and $T_2^+$ ($2^{++}$).
+  \item \textbf{Exact $\mathrm{SU}(N)$ gauge covariance:} All $528$ loops in $F_{\mu\nu}^{D_4,*}(x)$ are origin-anchored closed paths in $D_4$, so $F_{\mu\nu}^{D_4,*}(x)\mapsto g(x)F_{\mu\nu}^{D_4,*}(x)g(x)^\dagger$ identically for every $g:D_4\to\mathrm{SU}(N)$, making $q_{D_4}^*(x)$ and $\Tr((F_{\mu\nu}^{D_4,*}(x))^2)$ exactly gauge invariant.
+\end{enumerate}
+\end{theorem}
+
+On random Haar $\mathrm{SU}(3)$ link fields (\texttt{src/verify\_auxiliary\_numerical.py}), $F_{\mu\nu}^{D_4,*}(x)$ satisfies exact $\mathrm{SU}(3)$ gauge covariance to $3.69\times 10^{-16}$ and $q_{D_4}^*(x)$ is gauge invariant to $2.91\times 10^{-16}$.
+
+\section{Non-Abelian \texorpdfstring{$\mathrm{SU}(2)$}{SU(2)} BPST Instanton Scaling Verification}
+To verify that $O(a^4)$ accuracy holds in a genuinely non-Abelian, curved, self-dual gauge background (where $[F_{\mu\nu}, F_{\rho\sigma}]\neq 0$ and $[D_\alpha F, F]\neq 0$), we evaluate the exact analytic path-ordered link holonomies of a continuum regular-gauge $\mathrm{SU}(2)$ BPST instanton of radius $\rho$,
+\begin{equation}
+  A_\mu(x) = -\frac{2\,\eta^a_{\mu\nu} x_\nu}{x^2+\rho^2}\frac{\sigma^a}{2}, \qquad
+  U(x\to x+r) = \exp\!\left(-i\,\sigma^a\eta^a_{\mu\nu} r_\mu x_\nu \int_0^1 \frac{ds}{|x+sr|^2+\rho^2}\right),
+\end{equation}
+which integrates in closed form via $\arctan$ because $\eta^a_{\mu\nu}r_\mu(x_\nu+sr_\nu)=\eta^a_{\mu\nu}r_\mu x_\nu$ keeps the $\mathfrak{su}(2)$ direction strictly constant along every straight lattice edge. Table~\ref{tab:bpst} and Fig.~\ref{fig:fig2} report relative errors in both $F_{\mu\nu}$ and the topological charge density $q(x)$ at the instanton center $x=(0,0,0,0)$ (maximum curvature) and off-center at $x=(2,1,1,0)$ (active curvature gradient and non-Abelian commutators) across $\rho/a\in\{3,4,6,8,12,16\}$.
+
+\begin{table}[t]
+\centering
+\caption{Relative errors of field strength $F_{\mu\nu}$ and topological charge density $q(x)$ on an exact continuum non-Abelian $\mathrm{SU}(2)$ BPST instanton at center $x=(0,0,0,0)$ and off-center $x=(2,1,1,0)$. Both $F_{\mathrm{imp2}}$ and $F^*$ exhibit strict $O(a^4/\rho^4)$ non-Abelian convergence.}
+\label{tab:bpst}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lc|cccc|cccc@{}}
+\toprule
+Site $x$ & $\rho/a$ & $\delta F(\ZZ^4)$ & $\delta F(K_3)$ & $\delta F(F_{\mathrm{imp2}})$ & $\delta F(F^*)$ & $\delta q(\ZZ^4)$ & $\delta q(K_3)$ & $\delta q(F_{\mathrm{imp2}})$ & $\delta q(F^*)$ \\
+\midrule
+\multirow{3}{*}{$(0,0,0,0)$}
+ & $4$  & $7.87\times 10^{-2}$ & $9.57\times 10^{-2}$ & $7.66\times 10^{-3}$ & $1.49\times 10^{-2}$ & $1.51\times 10^{-1}$ & $1.82\times 10^{-1}$ & $1.53\times 10^{-2}$ & $2.95\times 10^{-2}$ \\
+ & $8$  & $2.05\times 10^{-2}$ & $2.55\times 10^{-2}$ & $4.70\times 10^{-4}$ & $1.10\times 10^{-3}$ & $4.07\times 10^{-2}$ & $5.03\times 10^{-2}$ & $9.41\times 10^{-4}$ & $2.21\times 10^{-3}$ \\
+ & $16$ & $5.19\times 10^{-3}$ & $6.48\times 10^{-3}$ & $2.88\times 10^{-5}$ & $7.22\times 10^{-5}$ & $1.04\times 10^{-2}$ & $1.29\times 10^{-2}$ & $5.75\times 10^{-5}$ & $1.44\times 10^{-4}$ \\
+\midrule
+\multirow{3}{*}{$(2,1,1,0)$}
+ & $4$  & $4.86\times 10^{-2}$ & $5.40\times 10^{-2}$ & $2.05\times 10^{-3}$ & $2.35\times 10^{-3}$ & $8.61\times 10^{-2}$ & $1.05\times 10^{-1}$ & $1.05\times 10^{-3}$ & $4.51\times 10^{-3}$ \\
+ & $8$  & $1.74\times 10^{-2}$ & $2.14\times 10^{-2}$ & $2.20\times 10^{-4}$ & $6.68\times 10^{-4}$ & $3.42\times 10^{-2}$ & $4.24\times 10^{-2}$ & $4.30\times 10^{-4}$ & $1.34\times 10^{-3}$ \\
+ & $16$ & $4.96\times 10^{-3}$ & $6.18\times 10^{-3}$ & $2.38\times 10^{-5}$ & $6.33\times 10^{-5}$ & $9.89\times 10^{-3}$ & $1.23\times 10^{-2}$ & $4.76\times 10^{-5}$ & $1.27\times 10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_bpst_instanton_nonabelian_clover_scaling.pdf}
+\caption{Non-Abelian $\mathrm{SU}(2)$ BPST instanton topological charge density error $|q-q_{\mathrm{cont}}|/|q_{\mathrm{cont}}|$ vs.\ radius $\rho/a$ at (a) instanton center $x=(0,0,0,0)$ and (b) off-center $x=(2,1,1,0)$. Both elementary-plaquette $D_4$ clovers $F_{\mathrm{imp2}}$ and $F^*$ achieve $O(a^4/\rho^4)$ scaling, reducing error at $\rho=16$ by $180\times$--$208\times$ ($F_{\mathrm{imp2}}$) and $72\times$--$78\times$ ($F^*$) over $\ZZ^4$. The sharp downward cusp in $F^*$ at $\rho=3$ in panel~(b) reflects a finite-radius sign-change zero crossing of $(q-q_{\mathrm{cont}})$ near $|x|/\rho=\sqrt{6}/3\approx 0.82$.}
+\label{fig:fig2}
+\end{figure}
+
+Notice an instructive physical distinction visible in Table~\ref{tab:bpst} and Fig.~\ref{fig:fig1}: for a single spherically symmetric BPST instanton where $D_\alpha$ acts radially, $F_{\mathrm{imp2}}=\frac{8}{3}F^{K_3}-\frac{5}{3}F^{\square}$ has a smaller $S^3$ angular-averaged $O(k^4)$ coefficient ($-\frac{23}{1620}$ vs.\ $-\frac{1}{60}$) together with stronger partial cancellation against the opposite-sign finite-field $O(a^4 F^3)$ $\sin(\Phi_L)$ term (achieving $180\times$--$208\times$ gain over $\ZZ^4$ at $\rho=16$), whereas $F^*$ eliminates \emph{all} $O(a^4)$ rotational anisotropy and off-plane leakage ($11{,}016\times$ more isotropic than $F_{\mathrm{imp2}}$ and $9.39\times 10^7\times$ more isotropic than $\ZZ^4$ at $\|k\|=0.04$). At small off-center radius $\rho=3$ ($|x|/\rho=\sqrt{6}/3$), $q_{D_4}^*-q_{\mathrm{cont}}$ passes through a sign-change zero crossing producing the non-monotonic dip visible in Fig.~\ref{fig:fig2}(b) before settling into strict $O(a^4/\rho^4)$ scaling for $\rho\ge 4$. Both operators are built purely from elementary $3$- and $4$-link planar loops.
+
+\section{Machine-Checked Formal Verification and Scope Boundaries}
+Every analytical result is verified across three independent layers:
+\begin{itemize}
+  \item \textbf{AST-audited zero-float SymPy} (\texttt{verify\_zero\_float.py} in \texttt{src/}): $10/10$ exact rational certificates pass (\texttt{cert\_01}--\texttt{cert\_10}), with \texttt{cert\_10} confirming $0$ float literals, $0$ float calls, and $0$ float imports.
+  \item \textbf{Standalone zero-import Lean \texttt{4.36.0}} (\texttt{D4Oa4IsotropicCloverAndTopology.lean} in \texttt{lean/}): $505$ lines, compiled under \texttt{-DwarningAsError=true} (\texttt{EXIT=0}), zero imports, zero \texttt{sorry}, zero \texttt{native\_decide}, and standard core axioms \texttt{[propext, Classical.choice, Quot.sound]} only across all $10$ theorems (\texttt{thm01}--\texttt{thm10}); exact SHA-256:\\
+  \texttt{40fbf1898e7a946122f82f19ce679deb5450213ba0c641ff987cb418a27ba0e6}.
+  \item \textbf{Independent float64 and pytest} (\texttt{verify\_auxiliary\_numerical.py}, \texttt{test\_verify.py}): confirms $24$-direction $O(a^6)$ anisotropy, non-Abelian BPST scaling, and $\mathrm{SU}(3)$ gauge covariance ($3.69\times 10^{-16}$); all $5/5$ pytest checks pass.
+\end{itemize}
+\textbf{Scope boundaries:} The symbolic derivative expansions in Theorems~\ref{thm:oa2_prog}--\ref{thm:fstar} are proved for smooth classical gauge fields (plane waves) and verified numerically on non-Abelian curved $\mathrm{SU}(2)$ BPST instantons; extending $F_{\mu\nu}^{D_4,*}$ to quantum one-loop radiative renormalization $Z_F(g_0)$ and dynamical $L=8$/$L=12$ $\mathrm{SU}(3)$ topological susceptibility $\chi_{\mathrm{top}}^{1/4}/\sqrt{\sigma}$ and $0^{-+}$ glueball GEVP measurements is left for future work.
+
+\begin{thebibliography}{9}
+\bibitem{SheikholeslamiWohlert1985} B.~Sheikholeslami and R.~Wohlert, \emph{Improved continuum limit lattice action for QCD with Wilson fermions}, Nucl.\ Phys.\ B \textbf{259} (1985), 572--596.
+\bibitem{Celmaster1982} W.~Celmaster, \emph{Gauge theories on the body-centered hypercubic lattice}, Phys.\ Rev.\ D \textbf{26} (1982), 2955--2963.
+\bibitem{BilsonThompson2003} S.~O.~Bilson-Thompson, D.~B.~Leinweber, and A.~G.~Williams, \emph{Highly-improved lattice field-strength tensor}, Ann.\ Phys.\ \textbf{304} (2003), 1--21.
+\bibitem{Luscher2010} M.~L\"uscher, \emph{Properties and uses of the Wilson flow in lattice QCD}, JHEP \textbf{08} (2010), 071.
+\bibitem{MorningstarPeardon1999} C.~J.~Morningstar and M.~J.~Peardon, \emph{The glueball spectrum from an anisotropic lattice study}, Phys.\ Rev.\ D \textbf{60} (1999), 034509.
+\bibitem{AthenodorouTeper2020} A.~Athenodorou and M.~Teper, \emph{The glueball spectrum of $\mathrm{SU}(3)$ gauge theory in $3+1$ dimensions}, JHEP \textbf{11} (2020), 172.
+\bibitem{Cycle12} L.~Eriksson, \emph{Global Optical Mass Gap, Exact Degree-8 Three-Gluon Coleman--Weinberg Potential, Unique $O(a^4 F^4)$ Double-Isotropy at $w_{K_3}^*=2/3$, and APE-Smeared Wrap-Free $L=8$ $\mathrm{SU}(3)$ QMC on 4D $D_4$}, AIRR.SCIENCE \texttt{ARR-2026-5MGWGMWQAJ96DR4F} (2026).
+\bibitem{Cycle13} L.~Eriksson, \emph{Exact $b=2$ Dual-Coset $W(F_4)$ Triality, Balaban Fluctuation-Field Gap, Tree-Level $O(a^2)$-Perfect RG Blocking, and Scale-Matched $L=8$ $\mathrm{SU}(3)$ Isotropy \& $0^{++}$ Glueball QMC on 4D $D_4$}, AIRR.SCIENCE \texttt{ARR-2026-7F4W67VFQW9MS81Q} (2026).
+\end{thebibliography}
+\end{document}

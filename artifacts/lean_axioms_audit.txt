@@ -1,0 +1,30 @@
+'D4Oa4IsotropicCloverAndTopology.thm01_clover_counts_and_bivector_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm02_exact_oa2_isotropic_arithmetic_progression' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm03_exact_ok4_rh60_over_k3_proportionality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm04_unique_oa4_isotropic_3clover_fstar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm05_z4_elementary_clover_anisotropic_nogo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm06_exact_sd_asd_chiral_algebra_and_parity_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm07_exact_oa4_isotropic_topological_charge_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm08_exact_oh48_pseudoscalar_a1m_and_schur_zero_mixing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm09_all_528_clover_loops_origin_anchored_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'D4Oa4IsotropicCloverAndTopology.thm10_master_cycle15_all_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
